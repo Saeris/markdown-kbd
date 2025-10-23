@@ -1,5 +1,5 @@
 {
-  "name": "markdown-kbd",
+  "name": "markdown-keyboard",
   "displayName": "Markdown Keyboard <kbd>",
   "description": "Adds HTML Keyboard <kbd> support to VSCode's markdown preview",
   "version": "0.0.1",
